@@ -23,7 +23,6 @@ function rot13(str) {
       code = str.charCodeAt(i);
       arr.push(code);
     }
-    
   }
   
   for (i = 0; i < arr.length; i++) 
