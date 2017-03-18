@@ -16,4 +16,5 @@ function factorialize(num) {
   return facto;
 }
 
-factorialize(5);`
+factorialize(5);
+````
