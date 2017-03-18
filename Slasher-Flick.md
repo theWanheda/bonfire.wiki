@@ -13,7 +13,5 @@ function slasher(arr, howMany) {
   
   return arr;
 }
-//returns [3]
-slasher([1, 2, 3], 2);
-
+slasher([1, 2, 3], 2); //returns [3]
 ```
