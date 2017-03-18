@@ -13,7 +13,8 @@ function rot13(str) {
   var arr = [];
   var code;
 
-  for (i = 0; i < str.length; i++) {
+  for (i = 0; i < str.length; i++) 
+  {
     if (str[i] == ' ') 
     {
       arr.push(' ');
