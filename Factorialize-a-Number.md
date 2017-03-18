@@ -7,7 +7,7 @@ Factorials are often represented with the shorthand notation n!
 For example: 5! = 1 * 2 * 3 * 4 * 5 = 120"
 
 Here is my code:
-
+```
 function factorialize(num) {
   var facto = 1;
   for (i = 1; i <= num; i++) {
@@ -17,3 +17,4 @@ function factorialize(num) {
 }
 
 factorialize(5);
+```
