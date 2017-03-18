@@ -15,9 +15,9 @@ function largestOfFour(arr) {
      {
        largest_num = arr[i][z];
      }
-   } //ends inner for loop
+   }
     largest_arr.push(largest_num);
-  } //ends outer for loop
+  }
   return largest_arr;
 }
 
